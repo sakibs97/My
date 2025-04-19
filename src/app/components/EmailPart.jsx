@@ -59,7 +59,7 @@ const EmailPart = () => {
                     <Link href="https://github.com/sakibs97">
                         <FaGithub className='h-10 w-10 text-[#ADB7BE]  cursor-pointer' />
                     </Link>
-                    <Link href="/linkedin.com">
+                    <Link href="https://www.linkedin.com/in/sakibs97/">
                         <IoLogoLinkedin className='h-10 w-10 text-[#ADB7BE]  cursor-pointer' />
                     </Link>
                 </div>
